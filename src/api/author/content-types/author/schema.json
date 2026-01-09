@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "authors",
+  "info": {
+    "singularName": "author",
+    "pluralName": "authors",
+    "displayName": "Author"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "curriculum": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "files"
+      ]
+    },
+    "linkedin": {
+      "type": "string",
+      "required": true,
+      "regex": "^(https?:\\/\\/)(www\\.)?[a-zA-Z0-9\\-._~:/?#\\[\\]@!$&'()*+,;=%]+$"
+    },
+    "github": {
+      "type": "string",
+      "required": true,
+      "regex": "^(https?:\\/\\/)(www\\.)?[a-zA-Z0-9\\-._~:/?#\\[\\]@!$&'()*+,;=%]+$"
+    }
+  }
+}

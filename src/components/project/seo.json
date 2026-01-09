@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_project_seos",
+  "info": {
+    "displayName": "seo",
+    "icon": "brush"
+  },
+  "options": {},
+  "attributes": {
+    "page_name": {
+      "type": "string",
+      "default": "default",
+      "required": true
+    },
+    "page_desc": {
+      "type": "text",
+      "default": "defult",
+      "required": true
+    },
+    "og_title": {
+      "type": "string"
+    },
+    "og_desc": {
+      "type": "string"
+    },
+    "og_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "og_url": {
+      "type": "string",
+      "regex": "^(https?:\\/\\/)(www\\.)?[a-zA-Z0-9\\-._~:/?#\\[\\]@!$&'()*+,;=%]+$"
+    },
+    "og_type": {
+      "type": "string",
+      "default": "website"
+    }
+  },
+  "config": {}
+}
